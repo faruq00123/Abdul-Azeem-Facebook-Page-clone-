@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook – Log in</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.content {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 44px 16px 0;
+  text-align: center;
+}
+
+.logo {
+  color: #1877f2;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 36px;
+}
+
+form input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  margin-bottom: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+form input::placeholder {
+  color: #8a8d91;
+}
+
+.login-btn {
+  width: 100%;
+  height: 48px;
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.forgot {
+  display: block;
+  margin: 18px 0 16px;
+  font-size: 14px;
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #ccd0d5;
+}
+
+.or-text {
+  margin: 0 12px;
+  font-size: 13px;
+  color: #606770;
+  background: #fff;
+}
+
+.create-btn {
+  width: 100%;
+  height: 44px;
+  background: #42b72a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+footer {
+  padding: 16px 0 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #737373;
+}
+
+.footer-links {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  margin: 0 6px;
+  color: #737373;
+  text-decoration: none;
+}
+
+.meta {
+  font-size: 12px;
+}
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <div class="content">
+      <div class="logo">facebook</div>
+
+      <form>
+        <input type="text" placeholder="Mobile number or email address" />
+        <input type="password" placeholder="Password" />
+
+        <button class="login-btn">Log In</button>
+      </form>
+
+      <a class="forgot" href="#">Forgotten password?</a>
+
+      <div class="divider">
+        <span></span>
+        <span class="or-text">or</span>
+        <span></span>
+      </div>
+
+      <button class="create-btn">Create New Account</button>
+    </div>
+
+    <footer>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Help</a>
+        <a href="#">More</a>
+      </div>
+      <div class="meta">Meta © 2022</div>
+      Abdus Salam Abdul Azeem
+
+    </footer>
+  </div>
+
+</body>
+</html>
